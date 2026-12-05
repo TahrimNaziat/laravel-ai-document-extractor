@@ -1,5 +1,7 @@
 # Laravel AI Document Extractor
 
+> **Status: work in progress.** This repository currently contains the design and documentation only. The local prototype has passed eight isolated validation tests, but source publication is incomplete. Installation and test commands below are planned usage and cannot yet be run from this repository.
+
 A small original portfolio component for evidence-grounded extraction from plain-text documents. Includes a framework-independent PHP validator and an optional Laravel HTTP client adapter for the OpenAI Responses API. Not a complete Laravel application.
 
 ## Design
